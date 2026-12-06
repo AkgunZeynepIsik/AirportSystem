@@ -1,30 +1,31 @@
 package airport;
 
 public class BoardingRequest {
-    private int passengerID;
-    private String flightNumber;
-    private long requestTime;
-     //constructor
-    public BoardingRequest(int passengerID, String flightNumber, long requestTime) {
-       this.passengerID=passengerID;
-       this.flightNumber=flightNumber;
-       this.requestTime=requestTime;
+    private int passengerId;
+    private String flightNo;
+    private long requestTime; //Request timestamp in milliseconds.
+
+    public BoardingRequest(int passengerId, String flightNo, long requestTime) {  //Adding the constructor
+        this.passengerId = passengerId;
+        this.flightNo = flightNo;
+        this.requestTime = requestTime;
     }
-    public int getPassengerID() {
-        return passengerID;
+    public int getPassengerId() { //the getter method for passenger ID!!
+        return passengerId;
+    }
+    public String getFlightNo() { //getter method for flight number
+        return flightNo;
     }
 
-    public String getFlightNumber() {
-        return flightNumber;
-    }
-
-     public long getRequestTime() {
+    public long getRequestTime() {//getter method for request time
         return requestTime;
-     }
-      //we can use toString for printing a clear output
-     @Override
-    public String toString() {
-        return "Passenger ID:"+passengerID+"\\Flight:"+flightNumber+"\\RequestTime:"+requestTime;
-     }
+    }
+
+    @Override
+    public String toString() {  //I use toString to print the outputs clearly
+        return "Boarding Request[PassengerID="+passengerId+
+                ", Flight Number="+flightNo+
+                ", Request Time="+requestTime+"]";
+    }
 
 }
