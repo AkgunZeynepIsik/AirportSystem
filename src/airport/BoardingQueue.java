@@ -4,7 +4,7 @@ public class BoardingQueue {
     private class Node{ //It is inner class that include a linked-linked based queue(We create node)
         BoardingRequest data;
         Node next;
-        Node(BoardingRequest data){
+        Node(BoardingRequest data){ //constructor
             this.data = data;
             this.next=null;
         }
@@ -23,7 +23,7 @@ public class BoardingQueue {
             rear.next=newNode;
             rear=newNode;
         }
-       count++;
+       count++; //increase the count
     }
 
     public BoardingRequest dequeue(){
@@ -38,7 +38,7 @@ public class BoardingQueue {
             rear=null;
         }
 
-        count--;
+        count--;//decrease the count
         return processed;
 
     }
