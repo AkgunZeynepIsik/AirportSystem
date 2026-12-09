@@ -4,7 +4,7 @@ public class BoardingQueueDemo {
     public static void main(String[] args){
 
         BoardingQueue queue=new BoardingQueue();
-        long baseTime=System.currentTimeMillis();
+        long baseTime=System.currentTimeMillis(); // It is
 
         System.out.println("<<<<<<< Adding 8 Boarding Requests >>>>>>>");
         queue.enqueue(new BoardingRequest(7,"AF11",baseTime+1000));
