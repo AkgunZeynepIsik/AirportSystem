@@ -26,7 +26,7 @@ public class BoardingQueue {
        count++; //increase the count
     }
 
-    public BoardingRequest dequeue(){
+    public BoardingRequest dequeue(){//removing
         if(front==null){
             System.out.println("Queue is empty! No boarding requests to process.");
             return null;
