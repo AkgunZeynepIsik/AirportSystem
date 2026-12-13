@@ -147,7 +147,16 @@ public class PassengerList {
 
     }
 
-
+    public Passenger[] toArray() {                          //This method copies the linked list into a temporary Passenger array,
+        Passenger[] arr = new Passenger[size]; //Create an array            //enabling O(nlogn) Merge Sort withut modifhing the original list
+        Node current = head;
+        int index = 0;
+        while (current != null) {
+            arr[index++] = current.data;
+            current = current.next;
+        }
+        return arr;
+    }
 }
 
 
