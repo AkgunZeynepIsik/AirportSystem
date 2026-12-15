@@ -19,6 +19,29 @@ public class AirportSystem {
     }
 
 
+    public void addBoardingRequest(BoardingRequest request) {
+        boardingQueue.enqueue(request);
+    }
+
+
+    public void addBoardingRecord(BoardingRecord record) {
+        boardingStack.push(record);
+    }
+
+    public void processBoardingRequest() {
+        BoardingRequest request = boardingQueue.dequeue();
+        if (request != null) {
+            BoardingRecord record =new BoardingRecord(
+                    request.getPassengerId(),
+                    request.getFlightNo(),
+                    System.currentTimeMillis()
+
+            );
+            boardingStack.push(record);
+            System.out.println("Processed Boarding Request --> Passenger ID: " + request.getPassengerId() + " (Flight Number: " + request.getFlightNo()+")");
+        }
+    }
+
 
 
 
