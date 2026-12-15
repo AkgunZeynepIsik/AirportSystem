@@ -50,9 +50,17 @@ public class AirportSystem {
         System.out.println("\n-3- Completed Boarding Records"); //Stack
         boardingStack.printStack();
 
+    }
 
-
-
+    public void sortAndPrintPassengersByTicketClass(){
+        Passenger[] passengers=passengerList.toArray();
+        if(passengers.length>1){
+            mergeSort(passengers,0,passengers.length-1);
+        }
+        System.out.println("\n ----- PASSENGERS SORTED BY TICKET CLASS ------");
+        for(int i=0;i<passengers.length;i++){
+            System.out.println((i+1)+". "+passengers[i]);
+        }
     }
 
 
