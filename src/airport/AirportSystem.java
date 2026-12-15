@@ -41,6 +41,19 @@ public class AirportSystem {
             System.out.println("Processed Boarding Request --> Passenger ID: " + request.getPassengerId() + " (Flight Number: " + request.getFlightNo()+")");
         }
     }
+    public void printSystemState(){
+        System.out.println("\n----- CURRENT AIRPORT SYSTEM STATE ------");
+        System.out.println("\n-1- Registered Passengers: ");  //Linked List
+        passengerList.printlist();
+        System.out.println("\n-2- Waiting Boarding Requests (Size: "+boardingQueue.size()+"):");//Queue
+        boardingQueue.printQueue();
+        System.out.println("\n-3- Completed Boarding Records"); //Stack
+        boardingStack.printStack();
+
+
+
+
+    }
 
 
 
