@@ -16,15 +16,15 @@ public class AirportSystem {
 
     public void addPassenger(Passenger passenger) {//Adds a passenger to the linked list
         passengerList.addPassenger(passenger);
-    }  //Add method
+    }
 
 
-    public void addBoardingRequest(BoardingRequest request) { //Add method for requests
+    public void addBoardingRequest(BoardingRequest request) { //Add method for requests (queue)
         boardingQueue.enqueue(request);
     }
 
 
-    public void addBoardingRecord(BoardingRecord record) {
+    public void addBoardingRecord(BoardingRecord record) { //Add method for records(stack)
         boardingStack.push(record);
     }
 
@@ -41,7 +41,7 @@ public class AirportSystem {
             System.out.println("Processed Boarding Request --> Passenger ID: " + request.getPassengerId() + " (Flight Number: " + request.getFlightNo()+")");
         }
     }
-    public void printSystemState(){
+    public void printSystemState(){ //printSystemState() prints the all data what we need
         System.out.println("\n----- CURRENT AIRPORT SYSTEM STATE ------");
         System.out.println("\n-1- Registered Passengers: ");  //Linked List
         passengerList.printlist();
