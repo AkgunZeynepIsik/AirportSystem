@@ -1,13 +1,13 @@
 package airport;
 
 public class AirportSystem {
-    private PassengerList passengerList;
+    private PassengerList passengerList;       //
     private BoardingQueue boardingQueue;
     private BoardingStack boardingStack;
 
 
 
-    public AirportSystem(PassengerList passengerList, BoardingQueue boardingQueue) {
+    public AirportSystem(PassengerList passengerList, BoardingQueue boardingQueue) {   //Constructor
         this.passengerList = new PassengerList();
         this.boardingQueue = new BoardingQueue();
         this.boardingStack = new BoardingStack();
@@ -16,10 +16,10 @@ public class AirportSystem {
 
     public void addPassenger(Passenger passenger) {//Adds a passenger to the linked list
         passengerList.addPassenger(passenger);
-    }
+    }  //Add method
 
 
-    public void addBoardingRequest(BoardingRequest request) {
+    public void addBoardingRequest(BoardingRequest request) { //Add method for requests
         boardingQueue.enqueue(request);
     }
 
