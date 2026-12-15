@@ -63,6 +63,15 @@ public class AirportSystem {
         }
     }
 
+    private int getClassPriority(String ticketClass){
+        if(ticketClass.equals("First")) return 1;
+        if(ticketClass.equals("Business")) return 2;
+        return 3;//It means the ticket class is ECONOMY
+    }
+
+
+
+
 
 
 
