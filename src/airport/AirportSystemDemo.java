@@ -16,5 +16,12 @@ public class AirportSystemDemo {
         system.addPassenger(new Passenger(85,"Isık OGUZ","AF113","First"));
         system.addPassenger(new Passenger(92,"Isık OGUZ","AF110","First"));
         system.addPassenger(new Passenger(10,"Isık OGUZ","AF151","First"));
+
+
+
+
+        System.out.println("<<<<< Adding 5 Boarding Requests >>>>");
+        system.addBoardingRequest(new BoardingRequest(20,"AF11",baseTime+1000));
+
     }
 }
