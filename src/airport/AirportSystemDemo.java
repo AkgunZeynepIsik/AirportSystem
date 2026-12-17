@@ -27,7 +27,7 @@ public class AirportSystemDemo {
         system.addBoardingRequest(new BoardingRequest(210,"AF111",baseTime+4000));
         system.addBoardingRequest(new BoardingRequest(240,"AF10",baseTime+5000));
 
-        System.out.println("<<<<< Adding 2 Initial Boarding Requests >>>>");
+        System.out.println("<<<<< Adding 2 Initial Boarding Requests >>>>");  //Adding 2 initial boarding requests
 
     }
 }
