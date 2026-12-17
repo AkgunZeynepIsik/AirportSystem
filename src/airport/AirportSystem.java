@@ -37,7 +37,7 @@ public class AirportSystem {
                     System.currentTimeMillis()
 
             );
-            boardingStack.push(record);
+            boardingStack.push(record);//Inserting records into the stack
             System.out.println("Processed Boarding Request --> Passenger ID: " + request.getPassengerId() + " (Flight Number: " + request.getFlightNo()+")");
         }
     }
