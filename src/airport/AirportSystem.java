@@ -1,7 +1,7 @@
 package airport;
 
 public class AirportSystem {
-    private PassengerList passengerList;       //
+    private PassengerList passengerList;       // Creating linked list(passenger list),queue (boarding queue) and a stack (boarding stack)
     private BoardingQueue boardingQueue;
     private BoardingStack boardingStack;
 
