@@ -29,8 +29,8 @@ public class AirportSystem {
     } //inserting a request in the stack
 
     public void processBoardingRequest() {
-        BoardingRequest request = boardingQueue.dequeue();
-        if (request != null) {
+        BoardingRequest request = boardingQueue.dequeue();//Removing a request from the queue
+        if (request != null) { //
             BoardingRecord record =new BoardingRecord(
                     request.getPassengerId(),
                     request.getFlightNo(),
