@@ -3,9 +3,9 @@ package airport;
 public class AirportSystemDemo {
     public static void main(String[] args) {
         AirportSystem system=new AirportSystem(); //Adding a system
-        long baseTime=System.currentTimeMillis();
+        long baseTime=System.currentTimeMillis(); //currentTimeMillis() for
 
-        System.out.println("<<<<< Adding 10 Passengers to Airport System >>>>");
+        System.out.println("<<<<< Adding 10 Passengers to Airport System >>>>"); //Adding 10 passengers
         system.addPassenger(new Passenger(41,"","AF11","First"));
         system.addPassenger(new Passenger(42,"Enes ","AF16","Business"));
         system.addPassenger(new Passenger(23,"Zeynep AKGUN","AF10","First"));
