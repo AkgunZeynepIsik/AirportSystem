@@ -21,12 +21,12 @@ public class AirportSystem {
 
     public void addBoardingRequest(BoardingRequest request) { //Add method for requests (queue)
         boardingQueue.enqueue(request);
-    }
+    } //inserting a request in the queue
 
 
     public void addBoardingRecord(BoardingRecord record) { //Add method for records(stack)
         boardingStack.push(record);
-    }
+    } //inserting a request in the stack
 
     public void processBoardingRequest() {
         BoardingRequest request = boardingQueue.dequeue();
