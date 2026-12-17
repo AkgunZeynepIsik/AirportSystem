@@ -2,7 +2,7 @@ package airport;
 
 public class AirportSystemDemo {
     public static void main(String[] args) {
-        AirportSystem system=new AirportSystem();
+        AirportSystem system=new AirportSystem(); //Adding a system
         long baseTime=System.currentTimeMillis();
 
         System.out.println("<<<<< Adding 10 Passengers to Airport System >>>>");
@@ -26,6 +26,8 @@ public class AirportSystemDemo {
         system.addBoardingRequest(new BoardingRequest(90,"AF111",baseTime+3000));
         system.addBoardingRequest(new BoardingRequest(210,"AF111",baseTime+4000));
         system.addBoardingRequest(new BoardingRequest(240,"AF10",baseTime+5000));
+
+        System.out.println("<<<<< Adding 2 Initial Boarding Requests >>>>");
 
     }
 }
