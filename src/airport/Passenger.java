@@ -3,7 +3,7 @@ package airport;
 public class Passenger {
     private int passengerID;
     private String passengerName;
-    private String flightNumber;
+    private String flightNumber;//Flight number (AF11,AF16,AF110
     private String ticketClass; //First Class=1,Business Class=2,Economy Class=3
     private char boardingGroup;   // 'A' is for first class,'B' is business class and 'C' is for economy class
 
@@ -41,12 +41,12 @@ public class Passenger {
     //We "toString" for printing the passenger details in a readable format.
     @Override
     public String toString() {
-        return "Passenger ID:"+passengerID+"\n\n"+
-        "Passenger Name:"+passengerName+"\n\n"+
-        "Flight Number:"+flightNumber+"\n\n" +
-        "Ticket Class(First,Business or Economy):"+ticketClass+"\n\n"+
-        "Boarding Group(A,B or C):"+boardingGroup+"\n\n";
-
+        return "Passenger ID: " + passengerID +
+                " || Name: " + passengerName +
+                " || Flight: " + flightNumber +
+                " || Class: " + ticketClass +
+                " || Group: " + boardingGroup;
+    }
 
 
 
