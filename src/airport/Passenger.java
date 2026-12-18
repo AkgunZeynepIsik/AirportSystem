@@ -3,11 +3,11 @@ package airport;
 public class Passenger {
     private int passengerID;
     private String passengerName;
-    private String flightNumber;//Flight number (AF11,AF16,AF110,AF111...) //Totaly there are
+    private String flightNumber;//Flight numbers (AF10, AF11, AF13, AF16, AF41, AF51, AF81, AF110, AF111, AF113, AF151.)
     private String ticketClass; //First Class=1,Business Class=2,Economy Class=3
     private char boardingGroup;   // 'A' is for first class,'B' is business class and 'C' is for economy class
 
-    public Passenger(int passengerID, String passengerName, String flightNumber,String ticketClass, char boardingGroup) {
+    public Passenger(int passengerID, String passengerName, String flightNumber,String ticketClass, char boardingGroup) { //Constructor for all variable
         this.passengerID =passengerID;
         this.passengerName = passengerName;
         this.flightNumber = flightNumber;
