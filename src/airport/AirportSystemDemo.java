@@ -7,16 +7,16 @@ public class AirportSystemDemo {
 
         // Adding 10 passengers with different ticket classes
         System.out.println("<<<<< Adding 10 Passengers to Airport System >>>>>");
-        system.addPassenger(new Passenger(41, "Lumiere Oguz", "AF11", "First", 1));
-        system.addPassenger(new Passenger(42, "Enes Oquz", "AF16", "Business", 2));
-        system.addPassenger(new Passenger(23, "Zeynep Akgun", "AF10", "Economy", 3));
-        system.addPassenger(new Passenger(46, "Mert Kaya", "AF51", "First", 1));
-        system.addPassenger(new Passenger(12, "Selin Demir", "AF81", "Economy", 3));
-        system.addPassenger(new Passenger(16, "Kaan Celik", "AF41", "Business", 2));
-        system.addPassenger(new Passenger(97, "Elif Sahin", "AF111", "Economy", 3));
-        system.addPassenger(new Passenger(85, "Burak Aydin", "AF113", "First", 1));
-        system.addPassenger(new Passenger(92, "Ceren Koc", "AF110", "Business", 2));
-        system.addPassenger(new Passenger(10, "Emre Arslan", "AF151", "Economy", 3));
+        system.addPassenger(new Passenger(41, "Lumiere Oguz", "AF11", "First", '1'));
+        system.addPassenger(new Passenger(42, "Enes Oquz", "AF16", "Business", '2'));
+        system.addPassenger(new Passenger(23, "Zeynep Akgun", "AF10", "Economy", '3'));
+        system.addPassenger(new Passenger(46, "Mert Kaya", "AF51", "First", '1'));
+        system.addPassenger(new Passenger(12, "Selin Demir", "AF81", "Economy", '3'));
+        system.addPassenger(new Passenger(16, "Kaan Celik", "AF41", "Business", '2'));
+        system.addPassenger(new Passenger(97, "Elif Sahin", "AF111", "Economy", '3'));
+        system.addPassenger(new Passenger(85, "Burak Aydin", "AF113", "First", '1'));
+        system.addPassenger(new Passenger(92, "Ceren Koc", "AF110", "Business", '2'));
+        system.addPassenger(new Passenger(10, "Emre Arslan", "AF151", "Economy", '3'));
 
         // Adding 5 boarding requests to the FIFO queue
         System.out.println("\n<<<<< Adding 5 Boarding Requests >>>>>");

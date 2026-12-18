@@ -7,7 +7,7 @@ public class AirportSystem {
 
 
 
-    public AirportSystem(PassengerList passengerList, BoardingQueue boardingQueue) {   //Constructor
+    public AirportSystem() {   //Constructor
         this.passengerList = new PassengerList();
         this.boardingQueue = new BoardingQueue();
         this.boardingStack = new BoardingStack();
