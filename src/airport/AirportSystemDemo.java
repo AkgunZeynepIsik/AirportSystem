@@ -1,33 +1,46 @@
 package airport;
 
 public class AirportSystemDemo {
-    public static void main(String[] args) {
-        AirportSystem system=new AirportSystem(); //Adding a system
-        long baseTime=System.currentTimeMillis(); //currentTimeMillis() for
+    public static void main(String[] args) {  // Creating the main airport system object
+        AirportSystem system = new AirportSystem(); // Getting the current system time in milliseconds to use as request timestamps
+        long baseTime = System.currentTimeMillis();
 
-        System.out.println("<<<<< Adding 10 Passengers to Airport System >>>>"); //Adding 10 passengers
-        system.addPassenger(new Passenger(41,"","AF11","First"));
-        system.addPassenger(new Passenger(42,"Enes ","AF16","Business"));
-        system.addPassenger(new Passenger(23,"Zeynep AKGUN","AF10","First"));
-        system.addPassenger(new Passenger(46,"Isık OGUZ","AF51","First"));
-        system.addPassenger(new Passenger(12,"Isık OGUZ","AF81","First"));
-        system.addPassenger(new Passenger(16,"Isık OGUZ","AF41","First"));
-        system.addPassenger(new Passenger(97,"Isık OGUZ","AF111","First"));
-        system.addPassenger(new Passenger(85,"Isık OGUZ","AF113","First"));
-        system.addPassenger(new Passenger(92,"Isık OGUZ","AF110","First"));
-        system.addPassenger(new Passenger(10,"Isık OGUZ","AF151","First"));
+        // Adding 10 passengers with different ticket classes
+        System.out.println("<<<<< Adding 10 Passengers to Airport System >>>>>");
+        system.addPassenger(new Passenger(41, "Lumiere Oguz", "AF11", "First", 1));
+        system.addPassenger(new Passenger(42, "Enes Oquz", "AF16", "Business", 2));
+        system.addPassenger(new Passenger(23, "Zeynep Akgun", "AF10", "Economy", 3));
+        system.addPassenger(new Passenger(46, "Mert Kaya", "AF51", "First", 1));
+        system.addPassenger(new Passenger(12, "Selin Demir", "AF81", "Economy", 3));
+        system.addPassenger(new Passenger(16, "Kaan Celik", "AF41", "Business", 2));
+        system.addPassenger(new Passenger(97, "Elif Sahin", "AF111", "Economy", 3));
+        system.addPassenger(new Passenger(85, "Burak Aydin", "AF113", "First", 1));
+        system.addPassenger(new Passenger(92, "Ceren Koc", "AF110", "Business", 2));
+        system.addPassenger(new Passenger(10, "Emre Arslan", "AF151", "Economy", 3));
 
+        // Adding 5 boarding requests to the FIFO queue
+        System.out.println("\n<<<<< Adding 5 Boarding Requests >>>>>");
+        system.addBoardingRequest(new BoardingRequest(41, "AF11", baseTime + 1000));
+        system.addBoardingRequest(new BoardingRequest(42, "AF16", baseTime + 2000));
+        system.addBoardingRequest(new BoardingRequest(23, "AF10", baseTime + 3000));
+        system.addBoardingRequest(new BoardingRequest(46, "AF51", baseTime + 4000));
+        system.addBoardingRequest(new BoardingRequest(12, "AF81", baseTime + 5000));
 
+        // Adding 2 initial boarding records directly to the LIFO stack
+        System.out.println("\n<<<<< Adding 2 Initial Boarding Records >>>>>");
+        system.addBoardingRecord(new BoardingRecord(92, "AF110", baseTime));
+        system.addBoardingRecord(new BoardingRecord(10, "AF151", baseTime + 500));
 
+        // Processing 4 requests from the queue and moving them into the stack
+        System.out.println("\n<<<<< Processing 4 Boarding Requests >>>>>");
+        for (int i = 0; i < 4; i++) {
+            system.processBoardingRequest();
+        }
 
-        System.out.println("<<<<< Adding 5 Boarding Requests >>>>"); //Adding 5 boarding requests
-        system.addBoardingRequest(new BoardingRequest(20,"AF11",baseTime+1000));
-        system.addBoardingRequest(new BoardingRequest(30,"AF16",baseTime+2000));
-        system.addBoardingRequest(new BoardingRequest(90,"AF111",baseTime+3000));
-        system.addBoardingRequest(new BoardingRequest(210,"AF111",baseTime+4000));
-        system.addBoardingRequest(new BoardingRequest(240,"AF10",baseTime+5000));
+        //Displaying the final state of linked List, queue, and stack
+        system.printSystemState();
 
-        System.out.println("<<<<< Adding 2 Initial Boarding Requests >>>>");  //Adding 2 initial boarding requests
-
+        //Sorting all registered passengers by ticketClass //First-> Business-> Economy
+        system.sortAndPrintPassengersByTicketClass();
     }
 }
