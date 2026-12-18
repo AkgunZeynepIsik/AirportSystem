@@ -3,7 +3,7 @@ package airport;
 public class Passenger {
     private int passengerID;
     private String passengerName;
-    private String flightNumber;//Flight number (AF11,AF16,AF110
+    private String flightNumber;//Flight number (AF11,AF16,AF110,AF111...) //Totaly there are
     private String ticketClass; //First Class=1,Business Class=2,Economy Class=3
     private char boardingGroup;   // 'A' is for first class,'B' is business class and 'C' is for economy class
 
