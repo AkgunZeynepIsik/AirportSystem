@@ -44,7 +44,7 @@ public class Passenger {
         return "Passenger ID:"+passengerID+"\n\n"+
         "Passenger Name:"+passengerName+"\n\n"+
         "Flight Number:"+flightNumber+"\n\n" +
-        "Ticket Class(Business or Economy):"+ticketClass+"\n\n"+
+        "Ticket Class(First,Business or Economy):"+ticketClass+"\n\n"+
         "Boarding Group(A,B or C):"+boardingGroup+"\n\n";
 
 
