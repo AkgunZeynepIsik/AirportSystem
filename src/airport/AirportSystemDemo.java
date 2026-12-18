@@ -8,15 +8,15 @@ public class AirportSystemDemo {
         // Adding 10 passengers with different ticket classes
         System.out.println("<<<<< Adding 10 Passengers to Airport System >>>>>");
         system.addPassenger(new Passenger(41, "Lumiere Oguz", "AF11", "First", 'A'));
-        system.addPassenger(new Passenger(42, "Enes Oquz", "AF16", "Business", 'A'));
+        system.addPassenger(new Passenger(42, "Enes Yilmaz", "AF16", "Business", 'A'));
         system.addPassenger(new Passenger(23, "Zeynep Akgun", "AF10", "Economy", 'B'));
-        system.addPassenger(new Passenger(46, "Mert Kaya", "AF51", "First", 'B'));
-        system.addPassenger(new Passenger(12, "Selin Demir", "AF81", "Economy", 'C'));
+        system.addPassenger(new Passenger(46, "Mehmet Celebi", "AF51", "First", 'B'));
+        system.addPassenger(new Passenger(12, "Eren Uz", "AF81", "Economy", 'C'));
         system.addPassenger(new Passenger(16, "Kaan Celik", "AF41", "Business", 'C'));
         system.addPassenger(new Passenger(97, "Elif Sahin", "AF111", "Economy", 'C'));
-        system.addPassenger(new Passenger(85, "Burak Aydin", "AF113", "First", 'A'));
+        system.addPassenger(new Passenger(85, "Hilal Yelekci", "AF113", "First", 'A'));
         system.addPassenger(new Passenger(92, "Ceren Koc", "AF110", "Business", 'B'));
-        system.addPassenger(new Passenger(10, "Emre Arslan", "AF151", "Economy", 'B'));
+        system.addPassenger(new Passenger(10, "Nihal Ates", "AF151", "Economy", 'B'));
 
         // Adding 5 boarding requests to the FIFO queue
         System.out.println("\n<<<<< Adding 5 Boarding Requests >>>>>");
