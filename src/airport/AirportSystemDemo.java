@@ -18,7 +18,7 @@ public class AirportSystemDemo {
         system.addPassenger(new Passenger(92, "Ceren Koc", "AF110", "Business", 'B'));
         system.addPassenger(new Passenger(10, "Nihal Ates", "AF151", "Economy", 'B'));
 
-        // Adding 5 boarding requests to the FIFO queue
+        //Adding 5 boarding requests to the FIFO queue
         System.out.println("\n<<<<< Adding 5 Boarding Requests >>>>>");
         system.addBoardingRequest(new BoardingRequest(41, "AF11", baseTime + 1000));
         system.addBoardingRequest(new BoardingRequest(42, "AF16", baseTime + 2000));
