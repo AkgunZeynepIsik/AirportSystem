@@ -26,7 +26,7 @@ public class AirportSystemDemo {
         system.addBoardingRequest(new BoardingRequest(46, "AF51", baseTime + 4000));
         system.addBoardingRequest(new BoardingRequest(12, "AF81", baseTime + 5000));
 
-        // Adding 2 initial boarding records directly to the LIFO stack
+        //Adding 2 initial boarding records directly to the LIFO stack
         System.out.println("\n<<<<< Adding 2 Initial Boarding Records >>>>>");
         system.addBoardingRecord(new BoardingRecord(92, "AF110", baseTime));
         system.addBoardingRecord(new BoardingRecord(10, "AF151", baseTime + 500));
