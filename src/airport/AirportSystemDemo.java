@@ -5,7 +5,7 @@ public class AirportSystemDemo {
         AirportSystem system = new AirportSystem(); //Getting the current system time in milliseconds to use as request timestamps
         long baseTime = System.currentTimeMillis();
 
-        // Adding 10 passengers with different ticket classes
+        //Adding 10 passengers with different ticket classes
         System.out.println("<<<<< Adding 10 Passengers to Airport System >>>>>");
         system.addPassenger(new Passenger(41, "Lumiere Oguz", "AF11", "First", 'A'));
         system.addPassenger(new Passenger(42, "Enes Yilmaz", "AF16", "Business", 'A'));
