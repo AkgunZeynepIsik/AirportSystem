@@ -2,7 +2,7 @@ package airport;
 
 public class AirportSystemDemo {
     public static void main(String[] args) {  //Creating the main airport system object
-        AirportSystem system = new AirportSystem(); // Getting the current system time in milliseconds to use as request timestamps
+        AirportSystem system = new AirportSystem(); //Getting the current system time in milliseconds to use as request timestamps
         long baseTime = System.currentTimeMillis();
 
         // Adding 10 passengers with different ticket classes
