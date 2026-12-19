@@ -31,7 +31,7 @@ public class AirportSystemDemo {
         system.addBoardingRecord(new BoardingRecord(92, "AF110", baseTime));
         system.addBoardingRecord(new BoardingRecord(10, "AF151", baseTime + 500));
 
-        // Processing 4 requests from the queue and moving them into the stack
+        //Processing 4 requests from the queue and moving them into the stack
         System.out.println("\n<<<<< Processing 4 Boarding Requests >>>>>");
         for (int i = 0; i < 4; i++) {
             system.processBoardingRequest();
