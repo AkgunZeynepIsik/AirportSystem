@@ -46,7 +46,7 @@ public class SeatPanel extends JPanel {
         String flight = (String) flightBox.getSelectedItem();
 
         for (int row = 1; row <= 10; row++) {
-            // null is the aisle in the middle
+            //null is the aisle in the middle
             for (String letter : new String[]{"A", "B", null, "C", "D"}) {
                 if (letter == null) {
                     grid.add(new JLabel(String.valueOf(row), SwingConstants.CENTER));
