@@ -1,10 +1,10 @@
 package airport;
 
 public class BoardingQueueDemo {
-    public static void main(String[] args){
+    public static void main(String[] args){ //demo class
 
-        BoardingQueue queue=new BoardingQueue();
-        long baseTime=System.currentTimeMillis(); // It is
+        BoardingQueue queue=new BoardingQueue();//create a new queue
+        long baseTime=System.currentTimeMillis(); //It returns the current time in milliseconds since January 1, 1970 (UTC)
 
         System.out.println("<<<<<<< Adding 8 Boarding Requests >>>>>>>");
         queue.enqueue(new BoardingRequest(7,"AF11",baseTime+1000));
@@ -17,7 +17,7 @@ public class BoardingQueueDemo {
         queue.enqueue(new BoardingRequest(14,"AF11",baseTime+8000));
 
 
-        System.out.println("Total requests in queue: "+queue.size());
+        System.out.println("Total requests in queue: "+queue.size()); //show the queue size
 
 
         System.out.println("\n--- Processing 3 Boarding Requests ---");
@@ -29,7 +29,7 @@ public class BoardingQueueDemo {
         }
 
         System.out.println("\n--- Remaining Boarding Queue(Size:"+queue.size()+") ---");
-        queue.printQueue();
+        queue.printQueue();//show the final result
 
 
 

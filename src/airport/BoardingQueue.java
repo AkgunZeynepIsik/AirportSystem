@@ -1,7 +1,7 @@
 package airport;
 
 public class BoardingQueue {
-    private class Node{ //It is inner class that include a linked-linked based queue(We create node)
+    private class Node{ //inner class (linked-linked based queue)
         BoardingRequest data;
         Node next;
         Node(BoardingRequest data){ //constructor
@@ -9,9 +9,9 @@ public class BoardingQueue {
             this.next=null;
         }
     }
-    private Node front; //front:the first request in the queue.
-    private Node rear;  //rear:the last request in the queue
-    private int count; //Count keeps the number of requests in the queue.
+    private Node front; //front is the first request in the queue
+    private Node rear;  //rear is the last request in the queue
+    private int count; //count keeps the number of requests in the queue
 
     public void enqueue(BoardingRequest request){
         Node newNode=new Node(request);
@@ -44,19 +44,19 @@ public class BoardingQueue {
     }
     public int size(){
         return count;
-    }
+    } //return count
 
-    public void printQueue(){
+    public void printQueue(){ //this method prints current data
         if(front==null){
             System.out.println("Boarding queue is empty.");
             return;
         }
-        Node current=front;
+        Node current=front; //create a current node that is front
         int position=1;
         while(current!=null){
             System.out.println(position+". "+current.data);
             current=current.next;
-            position++;
+            position++; //increase position (postfix)
         }
 
     }
