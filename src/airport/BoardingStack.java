@@ -1,7 +1,7 @@
 package airport;
 
 public class BoardingStack {
-    private class Node {  //Inner Node class for linked list based stack.
+    private class Node {  //inner "Node" class for linked list based stack
         BoardingRecord data;
         Node next;
 
@@ -11,30 +11,30 @@ public class BoardingStack {
         }
     }
 
-    private Node top; //it points to top of stack (first in first out, FIFO).
+    private Node top; //create top node
 
-    public BoardingStack() { //constructure
+    public BoardingStack() { //constructor
         this.top = null;
     }
 
 
-    public void push(BoardingRecord record) { //Adds a new boarding record to the top of the stack
-        Node newNode = new Node(record);//Create a newNode
-        newNode.next = top;//Link the newNode to previous top of stack
-        top = newNode;//Update top to the newNode
+    public void push(BoardingRecord record) { //adds a new boarding record to the top of the stack
+        Node newNode = new Node(record);
+        newNode.next = top; //link the newNode to previous top of stack
+        top = newNode; //update top to the newNode
     }
 
-    public BoardingRecord pop() {//Removes and returns the top boarding record from stack
+    public BoardingRecord pop() {//deletes and returns the top boarding record
         if (top == null) {
             System.out.println("Stack is empty! No boarding records to remove");
             return null;
         }
         BoardingRecord removed = top.data;
-        top = top.next;//Move top to the next node down
+        top = top.next; //move top to the next node down
         return removed;
     }
 
-    public BoardingRecord peek() { //It only shows(returns) the boarding records without deleting
+    public BoardingRecord peek() { //this method returns the boarding records without deleting
         if (top == null) {
             System.out.println("Stack is empty!! No boarding records to peek!!");
             return null;
@@ -43,7 +43,7 @@ public class BoardingStack {
     }
 
 
-    public void printStack() { //It prints all boarding records from top to bottom
+    public void printStack() { //it prints all boarding records(top to bottom)
         if (top == null) {
             System.out.println("Boarding stack is empty!!");
             return;
