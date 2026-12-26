@@ -3,7 +3,7 @@ package airport;
 public class BoardingStackDemo {
     public static void main(String[] args) {
         BoardingStack stack = new BoardingStack();//We created a new stack for boarding records
-        long baseTime=System.currentTimeMillis();//
+        long baseTime=System.currentTimeMillis();//currentTimeMillis() returns the current time in milliseconds since January 1, 1970 (UTC)
 
 
 
@@ -16,7 +16,7 @@ public class BoardingStackDemo {
         stack.push(new BoardingRecord(50,"AF11",baseTime+4000));
         stack.push(new BoardingRecord(60,"AF16",baseTime+5000));
 
-        System.out.println("Top Record: "+stack.peek());//Acces the top of the stack
+        System.out.println("Top Record: "+stack.peek());//Access the top of the stack
 
         System.out.println("\n<<<<<<< Removing 2 Boarding Records >>>>>>>");//LIFO
         System.out.println("Removed: " + stack.pop()); //Show the removed
@@ -26,7 +26,7 @@ public class BoardingStackDemo {
         System.out.println("\n<<<<<<< Remaining Boarding Stack >>>>>>>");
 
 
-        stack.printStack();//Printing the reamining stack
+        stack.printStack();//Printing the remaining stack
 
     }
 }
