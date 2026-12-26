@@ -27,7 +27,7 @@ public class PassengerListDemo {
 
 
         //remove a passenger by ID
-        System.out.println("--REMOVING PASSEMGER WITH ID 4--");
+        System.out.println("--REMOVING PASSENGER WITH ID 4--");
         if(list.removePassenger(4)){
             System.out.println("Passenger 4 removed.");
 
@@ -37,10 +37,10 @@ public class PassengerListDemo {
 
 
        //Search a passenger by ID.
-        System.out.println("--REMOVING PASSEMGER WITH ID 2--");
+        System.out.println("--SEARCHING FOR PASSENGER WITH ID 2--");
         Passenger found=list.findPassenger(2);
         if(found!=null){
-            System.out.println("Passenger"+ found +"found.");
+            System.out.println("Found: "+ found);
         }else{
             System.out.println("Passenger"+ found +"not found.");
         }
