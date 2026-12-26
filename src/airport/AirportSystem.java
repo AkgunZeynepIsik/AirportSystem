@@ -19,7 +19,7 @@ public class AirportSystem {
     }
 
 
-    public void addBoardingRequest(BoardingRequest request) { //Add method for requests (queue)
+    public void addBoardingRequest(BoardingRequest request) { //Adding method for requests (queue)
         boardingQueue.enqueue(request);
     } //inserting a request in the queue
 
@@ -30,14 +30,14 @@ public class AirportSystem {
 
     public void processBoardingRequest() {
         BoardingRequest request = boardingQueue.dequeue();//Removing a request from the queue
-        if (request != null) { //
+        if (request != null) { //if the request is not null
             BoardingRecord record =new BoardingRecord(
                     request.getPassengerId(),
                     request.getFlightNo(),
                     System.currentTimeMillis()
 
             );
-            boardingStack.push(record);//Inserting records into the stack
+            boardingStack.push(record);//inserting records into the stack
             System.out.println("Processed Boarding Request --> Passenger ID: " + request.getPassengerId() + " (Flight Number: " + request.getFlightNo()+")");
         }
     }
@@ -47,12 +47,12 @@ public class AirportSystem {
         passengerList.printlist();
         System.out.println("\n-2- Waiting Boarding Requests (Size: "+boardingQueue.size()+"):");//Queue
         boardingQueue.printQueue();
-        System.out.println("\n-3- Completed Boarding Records"); //Stack
+        System.out.println("\n-3- Completed Boarding Records"); //stack
         boardingStack.printStack();
 
     }
 
-    public void sortAndPrintPassengersByTicketClass(){
+    public void sortAndPrintPassengersByTicketClass(){ //this method sorts and prints passenger list
         Passenger[] passengers=passengerList.toArray();
         if(passengers.length>1){
             mergeSort(passengers,0,passengers.length-1);
@@ -63,14 +63,14 @@ public class AirportSystem {
         }
     }
 
-    private int getClassPriority(String ticketClass){
+    private int getClassPriority(String ticketClass){ //getter method for ticket class
         if(ticketClass.equals("First")) return 1;
         if(ticketClass.equals("Business")) return 2;
         return 3;//It means the ticket class is ECONOMY
     }
 
 
-    private void mergeSort(Passenger[] arr,int left,int right){
+    private void mergeSort(Passenger[] arr,int left,int right){ //merge sorting algorithm has O(nlogn) time complexity
         if(left<right){
             int mid = left+(right-left)/2;
             mergeSort(arr,left,mid);
