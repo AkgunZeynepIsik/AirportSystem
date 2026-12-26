@@ -3,17 +3,17 @@ package airport;
 
 public class PassengerList {
 
-    private static class Node { //
+    private static class Node {
         Passenger data;
         Node next;
 
-        Node(Passenger data) {
+        Node(Passenger data) { //Constructor
             this.data = data;
             this.next = null;
         }
     }
 
-    private Node head;
+    private Node head; //They are our variables
     private Node tail;
     private int size;
 
@@ -23,9 +23,9 @@ public class PassengerList {
         size = 0;
     }
 
-    public void addPassenger(Passenger p) {
+    public void addPassenger(Passenger p) { //It adds a new passenger in the passenger list
         Node newNode = new Node(p);
-        if (head == null) {
+        if (head == null) { //if head is null
             head = newNode;
             tail = newNode;
 
@@ -38,7 +38,7 @@ public class PassengerList {
     }
 
 
-    public boolean removePassenger(int id) {
+    public boolean removePassenger(int id) { //It removes id from the passenger list
         if (head == null) {
             return false;
         }
@@ -68,15 +68,15 @@ public class PassengerList {
         return true;
     }
 
-    public Passenger findPassenger(int id) {
-        Node current = head;
+    public Passenger findPassenger(int id) {  //Find method
+        Node current = head; //Create a current node
         while (current != null) {
             if (current.data.getPassengerID() == id) {
                 return current.data;
             }
             current = current.next;
         }
-        return null;
+        return null;  //return
 
     }
 
@@ -84,7 +84,7 @@ public class PassengerList {
         return size;
     }
 
-    public void printlist() {
+    public void printlist() { //Prints the current data
         if (head == null) {
             System.out.println("NO PASSENGERS");
             return;
@@ -96,8 +96,8 @@ public class PassengerList {
         }
     }
 
-    //SORTING
-    //First Class=1,Business Class=2,Economy Class=3
+
+    //Sorting method.First Class=1,Business Class=2,Economy Class=3
     private int classRank(String ticketClass) {
         if (ticketClass.equalsIgnoreCase("First")) {
             return 1;
@@ -110,7 +110,7 @@ public class PassengerList {
     }
 
 
-    public void sortByTicketClass() {
+    public void sortByTicketClass() { //Sorting method
         Node sorted = null;
         Node current = head;
 
@@ -148,7 +148,7 @@ public class PassengerList {
     }
 
     public Passenger[] toArray() {                          //This method copies the linked list into a temporary Passenger array,
-        Passenger[] arr = new Passenger[size]; //Create an array            //enabling O(nlogn) Merge Sort withut modifhing the original list
+        Passenger[] arr = new Passenger[size]; //Create an array            //enabling O(nlogn) Merge Sort without modifying the original list
         Node current = head;
         int index = 0;
         while (current != null) {

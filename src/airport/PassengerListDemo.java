@@ -1,6 +1,6 @@
 package airport;
 
-public class PassengerListDemo {
+public class PassengerListDemo {   //it is our demo class
     public static void main(String[] args){
        System.out.println("==TASK 1:PASSENGER LIST DEMO==");
        System.out.println();
