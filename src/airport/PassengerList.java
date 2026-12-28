@@ -110,41 +110,80 @@ public class PassengerList {
     }
 
 
-    public void sortByTicketClass() { //Sorting method
-        Node sorted = null;
-        Node current = head;
 
-        while (current != null) {
-            Node next = current.next;
-
-        if (sorted == null || classRank(current.data.getticketClass()) < classRank(sorted.data.getticketClass())) {
-            current.next = sorted;
-            sorted = current;
-
-
-        } else {
-            Node s = sorted;
-            while (s.next != null && classRank(current.data.getticketClass()) >= classRank(s.next.data.getticketClass())) {
-                s = s.next;
-            }
-                current.next = s.next;
-                s.next = current;
-
-
-            }
-
-
-            current = next;
-
-
+    public void sortByTicketClass() { //merge sort
+        if (head == null || head.next == null) {
+            return;
         }
-        head = sorted;
+
+        head = mergeSort(head);
+
 
         tail = head;
         while (tail != null && tail.next != null) {
             tail = tail.next;
         }
+    }
 
+    private Node mergeSort(Node node) {
+        if (node == null || node.next == null) {
+            return node;
+        }
+
+        Node mid = getMiddle(node);
+        Node rightHalf = mid.next;
+        mid.next = null;
+
+        Node left = mergeSort(node);
+        Node right = mergeSort(rightHalf);
+
+        return merge(left, right);
+    }
+
+    private Node getMiddle(Node node) {
+        Node slow = node;
+        Node fast = node.next;
+
+        while (fast != null && fast.next != null) {
+            slow = slow.next;
+            fast = fast.next.next;
+        }
+        return slow;
+    }
+
+    private Node merge(Node left, Node right) {
+        if (left == null) return right;
+        if (right == null) return left;
+
+        Node mergedHead;
+        // " <= " keeps the sort stable
+        if (classRank(left.data.getticketClass()) <= classRank(right.data.getticketClass())) {
+            mergedHead = left;
+            left = left.next;
+        } else {
+            mergedHead = right;
+            right = right.next;
+        }
+
+        Node current = mergedHead;
+        while (left != null && right != null) {
+            if (classRank(left.data.getticketClass()) <= classRank(right.data.getticketClass())) {
+                current.next = left;
+                left = left.next;
+            } else {
+                current.next = right;
+                right = right.next;
+            }
+            current = current.next;
+        }
+
+        if (left != null) {
+            current.next = left;
+        } else {
+            current.next = right;
+        }
+
+        return mergedHead;
     }
 
     public Passenger[] toArray() {                          //This method copies the linked list into a temporary Passenger array,
