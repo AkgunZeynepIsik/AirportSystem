@@ -9,7 +9,7 @@ public class BoardingStackDemo {
 
 
 
-        System.out.println("\n<<<<<<< Adding 5 Boarding Records >>>>>>>");//Adding 5 boarding records
+        System.out.println("\n<<<<<<< Adding 5 Boarding Records >>>>>>>");//Add 5 boarding records
         stack.push(new BoardingRecord(20,"AF11",baseTime+1000));
         stack.push(new BoardingRecord(30,"AF10",baseTime+2000));
         stack.push(new BoardingRecord(40,"AF13",baseTime+3000));
